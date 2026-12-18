@@ -1,7 +1,7 @@
 :root {
     color-scheme: light;
     --font-body: 'DM Sans', sans-serif;
-    background: #f2f2f2;
+    background: #202020 linear-gradient(#202020 50%, #f2f2f2 50%) fixed;
 }
 
 *,
@@ -13,7 +13,6 @@
 body {
     min-height: 100vh;
     margin: 0;
-    background: #f2f2f2;
     color: #181818;
     font-family: var(--font-body);
     line-height: 1.5;
