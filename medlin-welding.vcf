@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Medlin;Addison;;;
+FN:Addison Medlin
+ORG:Medlin Welding\, LLC
+TITLE:Owner
+TEL;TYPE=WORK,VOICE:+1-919-497-2262
+EMAIL;TYPE=INTERNET,WORK:medlinweldingllc@gmail.com
+ADR;TYPE=WORK:;;111 Foster Lane;Louisburg;NC;27549;USA
+URL:https://www.facebook.com/medlinwelding
+END:VCARD

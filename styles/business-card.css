@@ -1,0 +1,215 @@
+:root {
+    color-scheme: light;
+    --font-body: 'DM Sans', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: #202020;
+    color: #181818;
+    font-family: var(--font-body);
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible {
+    outline: 3px solid #9a1f1f;
+    outline-offset: 3px;
+}
+
+.page {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.brand-stage {
+    display: flex;
+    min-height: 32vh;
+    min-height: 32svh;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.5rem;
+    background: #202020;
+}
+
+.brand-banner {
+    width: min(100%, 300px);
+}
+
+.brand-banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    border-radius: 2px;
+}
+
+.business-card {
+    flex: 1;
+    width: 100%;
+    border-radius: 28px 28px 0 0;
+    background: #f2f2f2;
+}
+
+.sheet-content {
+    width: min(100%, 600px);
+    margin: 0 auto;
+    padding: 2rem 1.5rem 3rem;
+}
+
+.identity {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.portrait {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 auto;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.portrait img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 38%;
+    transform: scale(1.8);
+}
+
+.company {
+    margin: 0;
+    line-height: 1.35;
+}
+
+.company {
+    color: #4a4a4a;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 0.1rem 0;
+    font-size: 1.65rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+}
+
+.specialties {
+    margin: 1.25rem 0 0;
+    color: #4a4a4a;
+    font-size: clamp(0.65rem, 3.2vw, 0.8rem);
+    line-height: 1.5;
+}
+
+.actions {
+    display: flex;
+    margin-top: 1.5rem;
+}
+
+.save-action {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border: 0;
+    border-radius: 4px;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.save-action {
+    flex: 1;
+    min-width: 0;
+    background: #d32f2f;
+    color: #fff;
+}
+
+.save-action:hover {
+    background: #b71c1c;
+}
+
+svg {
+    width: 20px;
+    height: 20px;
+    flex: 0 0 auto;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+}
+
+.facebook-icon {
+    fill: currentColor;
+    stroke: none;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 2rem;
+}
+
+.contact-link {
+    display: flex;
+    min-height: 44px;
+    align-items: center;
+    gap: 1rem;
+    color: #181818;
+}
+
+.contact-link > svg {
+    width: 22px;
+    height: 22px;
+}
+
+.contact-copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    line-height: 1.4;
+}
+
+.contact-copy strong {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.contact-copy > span {
+    color: #555;
+    font-size: 0.85rem;
+    overflow-wrap: anywhere;
+}
+
+.contact-link:hover .contact-copy strong {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
